@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1170px;
+    margin: auto;
+    
+}
+.row{
+    display:flex;
+    flex-wrap: wrap;
+}
+#pass_toggler.dark_body{
+    background-color: #000;
+    color: #fff;
+}
+#pass_toggler{
+    background-color: rgb(202, 201, 201);
+    height: 100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+#pass_toggler input{
+    border:none;
+    outline: none;
+    padding: 17px 30px;
+    border-bottom-left-radius: 12px;
+    border-top-left-radius: 12px;
+
+}
+#pass_toggler input::placeholder{
+    color: #000;
+}
+#pass_toggler .btns{
+    background-color:transparent;
+    width:50px;
+    height: 50px;
+    overflow: hidden;
+    transition: 1s;
+}
+#pass_toggler .btns button{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: rgb(98, 98, 240);
+    color: #fff;
+    box-shadow: #000;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    transition: 0.5s;
+}
+#pass_toggler .btns .btn_up.active{
+    transform: translateY(-100%);
+}
+#pass_toggler .btns .btn_down.active{
+    transform: translateY(-100%);
+}
+#pass_toggler .btns button:last-child{
+    background-color: rgb(98, 98, 240);
+}
+.dark_toggle{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid white;
+    overflow: hidden;
+}
+.dark_toggle button{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.dark_toggle .sun{
+    background-color: #fff;
+    color: rgb(249, 189, 8);
+}
+.dark_toggle .moon{
+    background-color: #000;
+    color: #fff;
+}
+.dark_toggle .sun.test{
+    transform: translateY(-100%);
+}
+.dark_toggle .moon.test{
+    transform: translateY(-100%);
+}
